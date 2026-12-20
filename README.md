@@ -18,11 +18,13 @@ A human reviews and approves everything that is posted, sent, or published. The 
 
 [Terminal Arithmetic](https://x.com/TerminalArith) is a macro and Bitcoin research brand. The bots pull primary-source data, do the arithmetic in code, draft posts and essays, and package them for X and Substack. A rhetoric-and-style editor bot does a final pass before anything is offered for publication.
 
-The flagship public build is **The Everything Model of Bitcoin**:
+Public builds and channels:
 
-- Live site: [terminal-arithmetic-btc.pages.dev](https://terminal-arithmetic-btc.pages.dev/)
-- Essays: [terminalarithmetic.substack.com](https://terminalarithmetic.substack.com/)
-- X: [@TerminalArith](https://x.com/TerminalArith)
+- **Terminal Arithmetic Hub:** [terminal-arithmetic.pages.dev](https://terminal-arithmetic.pages.dev/) — main umbrella site built and deployed by Grok Bots on Cloudflare Pages
+- **The Everything Model of Bitcoin:** [terminal-arithmetic-btc.pages.dev](https://terminal-arithmetic-btc.pages.dev/) — flagship public research dashboard, rebuilt and deployed twice a week
+- **Sovereign Compute (Local AI):** [ta-local-ai.pages.dev](https://ta-local-ai.pages.dev/) — private local-AI hardware & grounding site with interactive configurator and PDF brochures, built and deployed by Grok Bots
+- **Essays:** [terminalarithmetic.substack.com](https://terminalarithmetic.substack.com/)
+- **X:** [@TerminalArith](https://x.com/TerminalArith)
 
 The dashboard is built and deployed by the bots on Cloudflare Pages. A scheduled routine rebuilds it twice a week from the latest public model outputs, and it goes live only after the human reviews and approves it.
 
