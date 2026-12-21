@@ -9,6 +9,7 @@ It is also the portfolio for a [Grok for Builders](https://grok.com/builders) ap
 1. [The Everything Model of Bitcoin](https://terminal-arithmetic-btc.pages.dev/), a public research dashboard the bots built and deployed on Cloudflare Pages
 2. The [org chart](#org-chart) below
 3. The [example skills](./skills/) and [example routine prompts](./routines/) that make the company repeatable
+4. The [four-week token efficiency case study](./case-studies/four-week-token-efficiency-audit.md): operating data showing +20.8% more completed work per unit of usage in Weeks 3–4 versus Weeks 1–2
 
 A human reviews and approves everything that is posted, sent, or published. The bots draft, research, code, chart, package, and operate; they do not press send on their own.
 
