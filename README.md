@@ -12,6 +12,42 @@ It is also the portfolio for a [Grok for Builders](https://grok.com/builders) ap
 
 A human reviews and approves everything that is posted, sent, or published. The bots draft, research, code, chart, package, and operate; they do not press send on their own.
 
+## How the lanes fit together
+
+Each program lane works only inside its own files and channels. Anything headed for a public surface waits at a human approval gate.
+
+```mermaid
+flowchart TB
+  Human(["Human operator<br/>approves every post, send, publish, and production deploy"])
+
+  subgraph CEO["CEO lane"]
+    COS["Chief of staff<br/>routes work"]
+    APQ["Approvals desk<br/>one queue of everything waiting"]
+    COS --- APQ
+  end
+
+  subgraph TAL["Terminal Arithmetic lane"]
+    TAD["Research, data, charts,<br/>X and Substack drafts"]
+  end
+
+  subgraph MKL["Music label lane"]
+    MLD["Songwriting workflow, metadata,<br/>promo kits"]
+  end
+
+  Human <--> COS
+  COS --> TAD
+  COS --> MLD
+  TAD <-.->|"lane-isolation wall:<br/>no cross-lane files or handoffs"| MLD
+
+  TAD --> APPROVE{"Human approval gate<br/>preview stays private until approved"}
+  MLD --> APPROVE
+  APPROVE -->|"approved"| PUB["Public: sites, posts, repos"]
+  APPROVE -->|"edited or rejected"| FIX["Back to the drafting bot"]
+  FIX --> TAD
+```
+
+**Try the code:** `examples/` has two runnable pieces of this stack (a FRED macro chart script and an `/api/rfq` Cloudflare Pages Function) with a [2-command quickstart](./examples/README.md#quickstart-2-commands). See also [ARCHITECTURE.md](./ARCHITECTURE.md) for lessons learned and [CHANGELOG.md](./CHANGELOG.md).
+
 ## The public work
 
 ### Terminal Arithmetic
@@ -25,6 +61,24 @@ Public builds and channels:
 - **Sovereign Compute (Local AI):** [ta-local-ai.pages.dev](https://ta-local-ai.pages.dev/) — private local-AI hardware & grounding site with interactive configurator and PDF brochures, built and deployed by Grok Bots
 - **Essays:** [terminalarithmetic.substack.com](https://terminalarithmetic.substack.com/)
 - **X:** [@TerminalArith](https://x.com/TerminalArith)
+
+Public code and data on GitHub:
+
+- [company-of-grok-bots](https://github.com/terminal-arithmetic/company-of-grok-bots): this showcase
+- [ta-open-macro-datasets](https://github.com/terminal-arithmetic/ta-open-macro-datasets): public-domain macro CSV datasets with explainers and charts
+- [agent-ready-pages-starter](https://github.com/terminal-arithmetic/agent-ready-pages-starter): MIT starter that makes a Cloudflare Pages site readable and callable by AI agents
+
+![Terminal Arithmetic Hub homepage, captured Dec 20, 2026](screenshots/terminal-arithmetic-hub.png)
+
+*Terminal Arithmetic Hub ([terminal-arithmetic.pages.dev](https://terminal-arithmetic.pages.dev/)), captured Dec 20, 2026.*
+
+![Sovereign Compute homepage, captured Dec 20, 2026](screenshots/sovereign-compute.png)
+
+*Sovereign Compute, the local-AI hardware division ([ta-local-ai.pages.dev](https://ta-local-ai.pages.dev/)), captured Dec 20, 2026.*
+
+![5-year breakeven inflation chart from the public macro datasets](screenshots/macro-chart-five-year-breakeven.png)
+
+*A bot-made chart of the 5-year breakeven inflation rate from public FRED data, published in [ta-open-macro-datasets](https://github.com/terminal-arithmetic/ta-open-macro-datasets).*
 
 The dashboard is built and deployed by the bots on Cloudflare Pages. A scheduled routine rebuilds it twice a week from the latest public model outputs, and it goes live only after the human reviews and approves it.
 
