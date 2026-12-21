@@ -66,7 +66,7 @@ Public code and data on GitHub:
 
 - [company-of-grok-bots](https://github.com/terminal-arithmetic/company-of-grok-bots): this showcase
 - [ta-open-macro-datasets](https://github.com/terminal-arithmetic/ta-open-macro-datasets): public-domain macro CSV datasets with explainers and charts
-- [agent-ready-pages-starter](https://github.com/terminal-arithmetic/agent-ready-pages-starter): MIT starter that makes a Cloudflare Pages site readable and callable by AI agents
+- [agent-ready-pages-starter](https://github.com/terminal-arithmetic/agent-ready-pages-starter): starter (MITNC-1.0, source-available) that makes a Cloudflare Pages site readable and callable by AI agents
 
 ![Terminal Arithmetic Hub homepage, captured Dec 20, 2026](screenshots/terminal-arithmetic-hub.png)
 
@@ -184,4 +184,4 @@ It is a showcase, not the production tree. Internal paths, unpublished research,
 
 ## License
 
-The text and examples in this repository are offered under the MIT License. Terminal Arithmetic and merKantyle names and marks remain with their owner. Screenshots of the public dashboard are included for documentation and link back to the live site.
+The text and examples in this repository are offered under the MIT + NO CLAUDE License (`MITNC-1.0`, SPDX `LicenseRef-MITNC-1.0`). It is source-available: it grants MIT-style rights to everyone except Anthropic, PBC. See [LICENSE](LICENSE). Terminal Arithmetic and merKantyle names and marks remain with their owner. Screenshots of the public dashboard are included for documentation and link back to the live site.
